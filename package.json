@@ -24,7 +24,7 @@
   "license": "ISC",
   "dependencies": {
     "@assemblyscript/loader": "^0.27.17",
-    "express": "^4.18.2"
+    "express": "^4.22.1"
   },
   "devDependencies": {
     "assemblyscript": "^0.27.17"
